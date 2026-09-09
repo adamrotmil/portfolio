@@ -80,6 +80,14 @@ export type LabItem = {
 
 export const LAB_ITEMS: LabItem[] = [
   {
+    title: "Encoding",
+    description:
+      "A spelling game I made for my daughter. Hear a word, write or type it, and try the tricky ones again. A little nightly practice, with a little glitter.",
+    url: "https://encoding-wheat.vercel.app",
+    tech: "React · Apple Pencil · Spaced practice",
+    thumbnail: "/images/lab/encoding.svg",
+  },
+  {
     title: "Ticker Sandbox",
     description:
       "A real-time crypto chart playground built on Benji Taylor's Liveline — live BTC/ETH/SOL feeds, order book, CVD, and a wild-swings mock market.",
