@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Adam Rotmil, Résumé: Design Engineering</title>
+<meta name="author" content="Adam Rotmil">
+<meta name="robots" content="noindex">
+<!--
+  Design-engineering résumé, in the same design as the general résumé on adamrotmil.com.
+  Build the PDF with:  node resume/design-engineering/build.mjs
+-->
+<style>
+@font-face { font-family: "Resume Newsreader Display"; src: url("fonts/newsreader-display-light.woff2") format("woff2"); font-weight: 300; }
+@font-face { font-family: "Resume Newsreader Text"; src: url("fonts/newsreader-text-light.woff2") format("woff2"); font-weight: 300; }
+@font-face { font-family: "Resume Inter Tight"; src: url("fonts/inter-tight-regular.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Resume Inter Tight"; src: url("fonts/inter-tight-semibold.woff2") format("woff2"); font-weight: 600; }
+@page { size: Letter; margin: 44px 63px 40px; }
+:root {
+  --ink: #141414;
+  --text: #262626;
+  --muted: #6e6e6e;
+  --rule: #d4d4d4;
+  --accent: #f15a22;
+  --card: #fbf4ee;
+  --display: "Resume Newsreader Display", Georgia, serif;
+  --serif: "Resume Newsreader Text", Georgia, serif;
+  --sans: "Resume Inter Tight", "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  font-family: var(--sans);
+  font-size: 11.6px;
+  line-height: 15.6px;
+  color: var(--text);
+}
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2.5px;
+}
+
+/* Header */
+h1 {
+  font-family: var(--display);
+  font-weight: 300;
+  font-size: 39px;
+  line-height: 42px;
+  letter-spacing: -0.4px;
+  color: var(--ink);
+}
+.flourish { width: 214px; height: 1.5px; background: var(--accent); margin: 10px 0 15px; }
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: var(--card);
+  border-left: 2px solid var(--accent);
+  padding: 10px 13px 11px 14px;
+}
+.card .portfolio { font-size: 17.5px; line-height: 23px; color: var(--ink); }
+.card .portfolio a { font-weight: 600; }
+.card .sub { color: var(--muted); font-size: 11.25px; margin-top: 3px; }
+.card .contact { text-align: right; font-size: 11.25px; line-height: 15.4px; color: var(--ink); }
+.card .contact a { text-decoration: none; }
+.card .contact .where { color: var(--muted); }
+
+.summary {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: 14.1px;
+  line-height: 19.6px;
+  color: var(--text);
+  margin: 14px 0 12px;
+}
+
+/* Sections */
+h2 {
+  font-family: var(--display);
+  font-weight: 300;
+  font-size: 17.5px;
+  line-height: 22px;
+  color: var(--text);
+  border-top: 1px solid var(--rule);
+  padding-top: 8px;
+  margin: 11px 0 7px;
+  break-after: avoid;
+}
+.job { margin-bottom: 8.5px; break-inside: avoid; }
+.job:last-child { margin-bottom: 0; }
+.head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; break-after: avoid; }
+.head .who { font-size: 12.4px; line-height: 16.5px; color: var(--ink); }
+.head .who b { font-weight: 600; }
+.head .who .dot { color: var(--muted); padding: 0 3px; }
+.head .when { font-size: 11.25px; color: var(--muted); white-space: nowrap; }
+.desc { color: var(--muted); break-after: avoid; }
+ul { list-style: none; margin-top: 2.5px; }
+li { position: relative; padding-left: 12.5px; margin-bottom: 1.5px; }
+li::before { content: "–"; position: absolute; left: 0; color: var(--muted); }
+li b { font-weight: 600; color: var(--ink); }
+.more { color: var(--muted); margin-top: 8px; }
+.more a { color: var(--ink); font-weight: 600; }
+.line { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 2.5px; }
+.line b { font-weight: 600; color: var(--ink); }
+.line .dot { color: var(--muted); padding: 0 3px; }
+.line .when { font-size: 11.25px; color: var(--muted); white-space: nowrap; }
+.skills { display: grid; grid-template-columns: 100px 1fr; row-gap: 3px; }
+.skills dt { font-weight: 600; color: var(--ink); }
+</style>
+</head>
+<body>
+
+<h1>Adam Rotmil</h1>
+<div class="flourish"></div>
+
+<div class="card">
+  <div>
+    <div class="portfolio">Portfolio: <a href="https://www.adamrotmil.com/">www.adamrotmil.com</a></div>
+    <div class="sub">Design and code: case studies, a lab of working prototypes, and writing</div>
+  </div>
+  <div class="contact">
+    <div><a href="mailto:adam.rotmil@gmail.com">adam.rotmil@gmail.com</a></div>
+    <div><a href="https://www.linkedin.com/in/adam-rotmil/">linkedin.com/in/adam-rotmil</a> · <a href="https://github.com/adamrotmil">github.com/adamrotmil</a></div>
+    <div class="where">Silver Spring, MD (Washington, DC area)</div>
+  </div>
+</div>
+
+<p class="summary">Designer who builds. For 15+ years I have designed web interfaces and design systems and shipped them with engineers. I spent three years in digital design and content strategy at The Pew Charitable Trusts, turning policy research and reporting into pages people read, and I have also designed for the U.S. Census Bureau, USCIS and the EPA. I design in Figma and build in React, TypeScript, Next.js and CSS. Claude Code and Codex are part of how I work, and I check what they produce before it ships.</p>
+
+<h2>Policy and advocacy</h2>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b>The Pew Charitable Trusts</b><span class="dot">·</span>Associate, Digital: design and content strategy</div>
+    <div class="when">Oct 2012 – 2015</div>
+  </div>
+  <div class="desc">Communications department of a nonpartisan research and public policy organization, Washington, DC</div>
+  <ul>
+    <li>Led digital design and content strategy for 76 projects, in policy areas from environmental conservation to consumer protection.</li>
+    <li>Led the digital transformation of Pew’s journalism initiative, working with investigative reporters on data-rich, visual stories.</li>
+    <li>Worked in the Sitecore CMS every day, so I know page templates and components from the content team’s side.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b><a href="https://www.adamrotmil.com/writing/">Advertising Week Social Club</a></b><span class="dot">·</span>Columnist</div>
+    <div class="when">2011 – 2014</div>
+  </div>
+  <ul>
+    <li>Fifteen columns on technology, data and how ideas reach people, among them <a href="https://www.adamrotmil.com/writing/visible-data-new-journalism/">Visible Data and The New Journalism</a>, on research and data visualization as direct journalism, and <a href="https://www.adamrotmil.com/writing/internet-search-and-advertising/">Internet Search and Advertising: Is My Information Private?</a></li>
+  </ul>
+</div>
+
+<h2>Design engineering and AI</h2>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b><a href="https://www.adamrotmil.com/">adamrotmil.com</a> and <a href="https://www.adamrotmil.com/lab/">Lab</a></b><span class="dot">·</span>Design and front-end development, independent</div>
+    <div class="when">2026</div>
+  </div>
+  <ul>
+    <li>Designed and built my portfolio in Next.js, React and TypeScript: 15 case studies, a lab and a writing archive on shared templates.</li>
+    <li>Built with Claude Code and Codex. I read every diff, run type checks, lint and the build, and test in the browser before it ships.</li>
+    <li>Lab: eleven working prototypes in code, including <a href="https://www.adamrotmil.com/lab/table/">Table</a>, a live operations deck with a satellite map (React, MapLibre GL), <a href="https://www.adamrotmil.com/lab/ticker-sandbox/">Ticker Sandbox</a>, real-time market charts, and <a href="https://www.adamrotmil.com/lab/encoding/">Encoding</a>, a spelling game I made for my daughter.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b><a href="https://www.adamrotmil.com/work/reflow/">Reflow</a></b><span class="dot">·</span>Senior Product Designer</div>
+    <div class="when">Jul 2026 – Present</div>
+  </div>
+  <div class="desc">An AI workspace for hardware engineering teams, where LLM agents turn source documents into traceable requirements and plans</div>
+  <ul>
+    <li>Prototyped in code, first in HTML and then in React and TypeScript on a design branch of the product’s front-end codebase.</li>
+    <li>Designed the agent workspace and its human-in-the-loop approval: the agent proposes changes, and nothing is committed until a person approves.</li>
+    <li>Designed source traceability so engineers can verify and trust agent output. It has shipped, with shared plans and version history.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b><a href="https://www.adamrotmil.com/work/clarvos/">Clarvos</a></b><span class="dot">·</span>Product Design Lead, founding design team</div>
+    <div class="when">Jan 2025 – Nov 2026</div>
+  </div>
+  <div class="desc">AI agents that plan, create and run advertising for small businesses</div>
+  <ul>
+    <li>Built the design system from scratch (design tokens and component library), then rebuilt it with the whole application for the rebrand, three weeks before public launch.</li>
+    <li>Worked with the branding agency and go-to-market team to carry the new brand into the application, landing page and launch materials.</li>
+    <li>Used Codex and the Figma MCP server to draft the redesign, then refined every screen and component by hand in Figma.</li>
+    <li>Wrote the reference files that keep AI output on brand: a Claude skill holding the voice, visual rules and banned-word list for copy, HTML prototypes and Figma frames.</li>
+    <li>Prototyped in code with Claude Code, and built a tool that tunes the look of generative AI image and video ads.</li>
+    <li>Led product design from founding MVP to public launch in April 2026, with the founders, 8 product managers and about 30 engineers. Led two product designers. Named a Top 3 Employee, Company Innovation Merit Award, 2025.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b>Cylitix, for U.S. Special Operations Command</b><span class="dot">·</span>Senior Product Designer</div>
+    <div class="when">Dec 2023 – Dec 2024</div>
+  </div>
+  <ul>
+    <li>Redesigned <a href="https://www.adamrotmil.com/work/vulcan/">Vulcan</a>, a platform connecting government technology scouts with commercial innovators, with the CTO. Set up its design system, user research practice and UX strategy, and worked with developers to streamline releases.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b><a href="https://www.adamrotmil.com/work/ai-training/">Frontier AI labs, contract</a></b><span class="dot">·</span>AI Training Specialist and Evaluator</div>
+    <div class="when">2024</div>
+  </div>
+  <ul>
+    <li>Evaluated frontier LLMs for multiple labs against multi-axis rubrics (SFT and RLHF rating, adversarial prompts, reasoning traces), and reviewed other evaluators’ ratings for QA. It is where I learned to check model output against a standard.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b>Toptal</b><span class="dot">·</span>Product Design Lead, freelance</div>
+    <div class="when">Oct 2021 – Present</div>
+  </div>
+  <ul>
+    <li><b><a href="https://www.adamrotmil.com/work/content-studio/">Content Studio</a>, U.S. Cyber Command.</b> Led design through Sprint Zero of a cyber-training platform’s authoring tools: page and exercise workbenches, the design system beneath them, and a Figma component library made to map to Storybook for developers.</li>
+    <li><b><a href="https://www.adamrotmil.com/work/respond/">Respond</a>, McLeod Software.</b> Led 0-to-1 design of a human-in-the-loop LLM workflow for trucking dispatch, with its design system. McLeod released it in 2025 as MPact.RespondAI, its first AI application.</li>
+    <li>Also <a href="https://www.adamrotmil.com/work/my-wellness/">My Wellness Research</a>, a cancer research platform now used in NIH-funded trials, <a href="https://www.adamrotmil.com/work/wild-brains/">Wild Brains</a> and Grata.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b>AstraZeneca</b><span class="dot">·</span>Product Discovery and Design Lead, Digital Health</div>
+    <div class="when">Sep 2020 – Mar 2022</div>
+  </div>
+  <ul>
+    <li>Led two designers and a developer on <a href="https://www.adamrotmil.com/work/care/">CARE</a>, mobile and web tools for reporting symptoms during cancer treatment. Ran 100+ research interviews and biweekly design sprints, each testing a hypothesis by prototype.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b>Accenture Song</b><span class="dot">·</span>Craft Lead, Interaction Design</div>
+    <div class="when">Sep 2018 – Sep 2020</div>
+  </div>
+  <div class="desc">Washington, DC studio; also Interaction Design Manager, Sep 2018 – Sep 2019</div>
+  <ul>
+    <li><b><a href="https://www.adamrotmil.com/work/uscis/">USCIS</a>.</b> Named Key Personnel and interaction design lead for CIS 2, the identity and case-management system that 5,000+ adjudicators use on about 35,000 immigration applications a day. Led six designers, from 100+ field interviews to UI patterns built to Section 508 and WCAG accessibility standards.</li>
+    <li><b>U.S. Census Bureau.</b> Led design with the bureau’s Chief Data Officer to rework the experience for the people who provide public data and the people who use it.</li>
+    <li>Co-led the studio’s interaction design craft as it grew from 40 to 150+ designers; mentored 70+ designers.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b><a href="https://www.adamrotmil.com/work/t-rowe-price/">T. Rowe Price</a></b><span class="dot">·</span>UX Design Lead, Senior Manager</div>
+    <div class="when">Jul 2017 – Sep 2018</div>
+  </div>
+  <ul>
+    <li>Led five designers in retail investment and contributed to the company-wide enterprise design system. Ran the design sprint that moved 401(k) withdrawals from phone calls to self-service.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b>Perfecta</b><span class="dot">·</span>Senior Product Designer</div>
+    <div class="when">Oct 2016 – Jul 2017</div>
+  </div>
+  <ul>
+    <li>First product designer: led two designers on secure communications apps, and wrote the company-wide brand standards guide.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b>Accenture, for U.S. Veterans Affairs</b><span class="dot">·</span>Software Engineer, contract</div>
+    <div class="when">Jan 2016 – Oct 2016</div>
+  </div>
+  <ul>
+    <li>Coded Annie 2.0, a health chatbot for veterans’ care, in Angular with unit tests.</li>
+  </ul>
+</div>
+
+<div class="job">
+  <div class="head">
+    <div class="who"><b>Adam Rotmil Partners</b><span class="dot">·</span>Product Designer, independent practice</div>
+    <div class="when">2002 – Jan 2018</div>
+  </div>
+  <ul>
+    <li><b><a href="https://www.adamrotmil.com/work/benchling/">Benchling</a>, with Code and Theory.</b> A page architecture, component system and responsive template guide for the marketing site, so the team could assemble new pages from parts instead of starting each one from scratch.</li>
+    <li>Platforms and design systems for <a href="https://www.adamrotmil.com/work/goldman-sachs/">Goldman Sachs</a>, JPMorgan Chase, State Street, the U.S. EPA and Harvard University.</li>
+  </ul>
+</div>
+
+<h2>Teaching and education</h2>
+<div class="line"><div><b>Maryland Institute College of Art</b><span class="dot">·</span>Faculty, M.P.S. Design program. Taught graduate product design.</div><div class="when">Sep 2017 – Jan 2020</div></div>
+<div class="line"><div><b>The Art Institute of Boston at Lesley University</b><span class="dot">·</span>B.F.A., Design</div></div>
+<div class="line"><div><b>Basel School of Design</b><span class="dot">·</span>Guest student, Typography</div></div>
+
+<h2>Skills</h2>
+<dl class="skills">
+  <dt>Front end</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Angular, Git and GitHub, responsive layout, accessibility (WCAG, Section 508)</dd>
+  <dt>Design systems</dt><dd>Design tokens, component libraries, page templates and template guides, documentation, Figma, Storybook, CMS-driven sites (Sitecore)</dd>
+  <dt>AI workflow</dt><dd>Claude Code, Codex, Cursor, Claude Design, Model Context Protocol (MCP), Figma MCP, skills and reference files, code review of AI output, LLM evaluation</dd>
+  <dt>Design</dt><dd>Visual design, typography, interaction design, information architecture, data visualization, content strategy</dd>
+</dl>
+
+</body>
+</html>
